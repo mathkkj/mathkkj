@@ -7,7 +7,6 @@
 developing games, web applications and interactive experiences.
 
 [![Portfolio](https://img.shields.io/badge/portfolio-0c1110?style=for-the-badge&logo=googlechrome&logoColor=a6e8ba)](https://mathkkj.github.io/portifolio)
-[![GitHub](https://img.shields.io/badge/github-0c1110?style=for-the-badge&logo=github&logoColor=a6e8ba)](https://github.com/mathkkj)
 [![itch.io](https://img.shields.io/badge/itch.io-0c1110?style=for-the-badge&logo=itchdotio&logoColor=FA5C5C)](https://mathkkj.itch.io/)
 <br>
 <img src="./assets/icon-me-1.png" width="120" alt="Profile image" />
