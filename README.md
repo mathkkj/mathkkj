@@ -1,56 +1,67 @@
-
 <div align="center">
 
-# mathkkj
+# matheus cabral
 
-### software developer | game developer
+### software developer · game developer
 
 developing games, web applications and interactive experiences.
 
-[portfolio](https://mathkkj.github.io/portifolio) · [github](https://github.com/mathkkj)
+[![Portfolio](https://img.shields.io/badge/portfolio-0c1110?style=for-the-badge&logo=googlechrome&logoColor=a6e8ba)](https://mathkkj.github.io/portifolio)
+[![GitHub](https://img.shields.io/badge/github-0c1110?style=for-the-badge&logo=github&logoColor=a6e8ba)](https://github.com/mathkkj)
+[![itch.io](https://img.shields.io/badge/itch.io-0c1110?style=for-the-badge&logo=itchdotio&logoColor=FA5C5C)](https://mathkkj.itch.io/)
+<br>
+<img src="./assets/icon-me-1.png" width="180" alt="Profile image" />
 
 </div>
 
 ---
 
-### about me
+## about me
 
 hey! i'm Math, a software developer from Brazil.
 
-- 🎮 interested in game development and game design
-- 💻 building web applications and interactive experiences
-- 🐧 interested in Linux and open-source projects
-- 🚀 always learning and experimenting with new technologies
-
-### technologies
-
-**game development**
-- Godot
-- GDScript
-
-**web development**
-- JavaScript
-- React
-- Node.js
-- Expo
-
-**tools**
-- Git & GitHub
-- Linux
-- VS Code
-
-### featured projects
-
-- **RogueNave** — game development project made with Godot.
-- **Portfolio** — my personal developer portfolio.
-
-### currently exploring
-
-- Game programming
-- Full-stack development
-- Software architecture
+i'm interested in game development, software engineering and interactive experiences. i enjoy experimenting with different technologies, building games and developing web applications.
 
 ---
+
+## technologies
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=godot,js,react,nodejs,git,github,linux,vscode&perline=8" />
+
+</div>
+
+<div align="center">
+
+![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+
+</div>
+
+---
+
+## currently exploring
+
+- Game development with Godot
+- Web applications and interactive experiences
+- Linux environments and open-source ecosystems
+- Personal software projects
+
+---
+
+## github analytics
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=mathkkj&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0c1110&title_color=a6e8ba&text_color=c9d1d9&icon_color=b9a5ff" width="100%" />
+    </td>
+    <td width="40%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathkkj&layout=compact&langs_count=8&hide_border=true&bg_color=0c1110&title_color=a6e8ba&text_color=c9d1d9" width="100%" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
 
