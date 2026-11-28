@@ -55,10 +55,10 @@ i'm interested in game development, software engineering and interactive experie
 <table>
   <tr>
     <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=mathkkj&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0c1110&title_color=a6e8ba&text_color=c9d1d9&icon_color=b9a5ff" width="100%" />
+      <img src="https://github-stats-extended.vercel.app/api?username=mathkkj&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0c1110&title_color=a6e8ba&text_color=c9d1d9&icon_color=b9a5ff" width="100%" />
     </td>
-    <td width="40%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathkkj&layout=compact&langs_count=8&hide_border=true&bg_color=0c1110&title_color=a6e8ba&text_color=c9d1d9" width="100%" />
+    <td width="50%">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=mathkkj&layout=compact&langs_count=8&hide_border=true&bg_color=0c1110&title_color=a6e8ba&text_color=c9d1d9" width="100%" />
     </td>
   </tr>
 </table>
