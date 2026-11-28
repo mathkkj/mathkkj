@@ -10,15 +10,15 @@ developing games, web applications and interactive experiences.
 [![GitHub](https://img.shields.io/badge/github-0c1110?style=for-the-badge&logo=github&logoColor=a6e8ba)](https://github.com/mathkkj)
 [![itch.io](https://img.shields.io/badge/itch.io-0c1110?style=for-the-badge&logo=itchdotio&logoColor=FA5C5C)](https://mathkkj.itch.io/)
 <br>
-<img src="./assets/icon-me-1.png" width="180" alt="Profile image" />
+<img src="./assets/icon-me-1.png" width="120" alt="Profile image" />
+<img src="./assets/icon-me-2.png" width="120" alt="Profile image" />
 
 </div>
 
----
-
 ## about me
 
-hey! i'm Math, a software developer from Brazil.
+hey! i'm Math, a software developer from Brazil. 🇧🇷
+
 
 i'm interested in game development, software engineering and interactive experiences. i enjoy experimenting with different technologies, building games and developing web applications.
 
@@ -39,7 +39,6 @@ i'm interested in game development, software engineering and interactive experie
 
 </div>
 
----
 
 ## currently exploring
 
