@@ -6,7 +6,7 @@
 
 developing games, web applications and interactive experiences.
 
-[![Portfolio](https://img.shields.io/badge/portfolio-0c1110?style=for-the-badge&logo=googlechrome&logoColor=a6e8ba)](https://mathkkj.github.io/portifolio)
+[![Portfolio](https://img.shields.io/badge/portfolio-0c1110?style=for-the-badge&logo=googlechrome&logoColor=a6e8ba)](https://mathdev-portifolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0c1110?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/matheus-cabral-2a4a52412/)
 [![itch.io](https://img.shields.io/badge/itch.io-0c1110?style=for-the-badge&logo=itchdotio&logoColor=FA5C5C)](https://mathkkj.itch.io/)
 
